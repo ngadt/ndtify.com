@@ -46,6 +46,7 @@ chat/api.php      # API cho widget (init / send / poll / identify / typing)
 chat/webhook.php  # Telegram gọi vào đây khi có tin trong group
 chat/handler.php  # xử lý update (dùng chung webhook + pull)
 chat/file.php     # proxy ảnh/file agent gửi từ Telegram (không lộ bot token)
+chat/upload.php   # khách (hoặc site WP làm bằng wp-coreframe) gửi ảnh/PDF/TXT/ZIP ≤10 MB → sendPhoto/sendDocument vào topic; không lưu file ở server, file.php stream lại từ Telegram
 chat/setup.php    # trang kiểm tra cấu hình + đăng ký webhook
 chat/pull.php     # DEV: kéo tin bằng getUpdates khi chạy localhost
 chat/data/        # SQLite + log (Apache chặn truy cập trực tiếp)
