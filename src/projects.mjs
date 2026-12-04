@@ -4,6 +4,51 @@
 
 export const PROJECTS = [
   {
+    slug: 'thiep-cuoi-minh-thanh',
+    name: 'Minh Thạnh Wedding Cards',
+    domain: 'thiepcuoiminhthanh.com',
+    url: 'https://thiepcuoiminhthanh.com/',
+    seoTitle: 'Minh Thạnh: Wedding Card Printer Website',
+    metaDescription: 'Custom WordPress site for Minh Thạnh, a Tây Ninh wedding card printer since 2000: 147 designs in four price tiers and a print-order form with live preview.',
+    industry: 'Wedding cards & printing',
+    location: 'Tây Ninh, Vietnam',
+    category: 'Website + online ordering',
+    services: ['Custom WordPress theme', 'Card catalogue by price tier', 'Online print-order form', 'Telegram & email order alerts'],
+    stack: ['WordPress', 'Custom theme', 'PHP', 'Vanilla JavaScript', 'Telegram Bot API'],
+    summary:
+      'A wedding card and print shop in Tây Ninh since 2000. Couples browse 147 card designs by budget, then send everything the shop needs to print in one guided form instead of a long Zalo thread.',
+    overview: [
+      'Thiệp Cưới Minh Thạnh has printed wedding invitations in Tây Ninh, southern Vietnam, since 2000. Alongside wedding cards it prints birthday, housewarming and longevity cards, business cards, labels, flyers and packaging. Couples who ordered their own invitations here now come back to order cards for their children’s weddings.',
+      'Most orders used to arrive as a stream of Zalo messages: names, parents, ceremony times, venues, photos, then corrections. The website had to show the designs by budget, and then collect a complete, correctly worded order in one go, so the shop can design the card and send a proof straight away.',
+    ],
+    highlights: [
+      {
+        title: 'Catalogue by budget',
+        text: 'Wedding cards sit in four price tiers (2,200–2,800đ, 2,800–3,500đ, from 3,500đ, and premium), each with its design count. Price, minimum quantity, discounts and printing time are written once per tier and every design in it reads them, so a price change is a single edit. Each design page lets visitors zoom in to read the card’s inner text.',
+      },
+      {
+        title: 'A print-order form that speaks wedding',
+        text: 'Five sections follow how a Vietnamese invitation is written: ceremony type (Vu Quy, Tân Hôn or Thành Hôn), birth order of the bride and groom, a “deceased” mark so parents’ names are printed the respectful way, a second reception for the other family, and what the QR code should hold. The lunar date is filled in from the date picked, a live card summary updates as you type, and the form saves itself on the device.',
+      },
+      {
+        title: 'Orders land on the shop’s phone',
+        text: 'Each order is stored in its own “Print orders” screen in WordPress, emailed, and pushed to the shop’s Telegram with all five sections and any attached photos. Every design page also has an “Order this design” box that works the same way, for couples who want a call back first.',
+      },
+      {
+        title: 'Built for walk-in customers too',
+        text: 'A QR code in the header opens Google Maps directions to the shop at 476 Lạc Long Quân, next to opening hours (8am–8pm, Sundays included) and one-tap call and Zalo buttons, because many couples still want to feel the paper before they choose.',
+      },
+      {
+        title: 'Easy for a family shop to run',
+        text: 'Designs are a content type of their own, with no page builder: add photos and a code and the design appears in its tier. Every text block on the site is editable in place, and the site sends a Telegram reminder before hosting and domain renewals fall due.',
+      },
+    ],
+    image: { src: '/images/work/thiepcuoiminhthanh.webp', sm: '/images/work/thiepcuoiminhthanh-sm.webp', alt: 'Minh Thạnh homepage with a pink floral hero, wedding card photos and a directions QR code in the header' },
+    gallery: [
+      { src: '/images/work/thiepcuoiminhthanh-form.webp', alt: 'The “send your print details” form, with a live summary of the invitation on the right' },
+    ],
+  },
+  {
     slug: 'lithaco',
     performance: 'Google PageSpeed 95–100',
     name: 'LITHACO',
