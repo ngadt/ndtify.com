@@ -5,7 +5,6 @@ export const SITE = {
   url: 'https://ndtify.com',
   email: 'support@ndtify.com',
   tagline: 'Websites, web apps, WordPress plugins & Shopify apps',
-  shopifyPartner: 'https://apps.shopify.com/partners/ndtify',
   ogImage: '/images/og-image.jpg',
   assetVersion: '20261106',
 };
@@ -13,7 +12,6 @@ export const SITE = {
 export const NAV = [
   { href: '/services/', label: 'Services' },
   { href: '/work/', label: 'Work' },
-  { href: '/apps/hubstock/', label: 'HubStock' },
   { href: '/#about', label: 'About' },
   { href: '/#process', label: 'Process' },
   { href: '/#faq', label: 'FAQ' },
@@ -24,11 +22,6 @@ export const esc = (s = '') =>
   String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export const abs = (path) => SITE.url + path;
-
-/** HubStock brand: icon + full app name, the same as the Shopify App Store listing. */
-export const HUB = { name: 'HubStock - Multi-Store Sync', short: 'HubStock', icon: '/images/hubstock/icon.webp' };
-export const hubIcon = (px = 24) =>
-  `<img src="${HUB.icon}" width="${px}" height="${px}" alt="" class="app-icon" loading="lazy">`;
 
 const LOGO_SVG = (id) => `<svg class="logo-mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true">
           <rect width="32" height="32" rx="9" fill="url(#${id})"/>
@@ -46,7 +39,6 @@ export const ORGANIZATION = {
   description:
     'NDTify is an independent web and app development studio, building custom websites, web apps, WordPress plugins, WooCommerce stores and Shopify apps since 2014.',
   foundingDate: '2014',
-  sameAs: [SITE.shopifyPartner],
   contactPoint: { '@type': 'ContactPoint', contactType: 'sales', email: SITE.email, availableLanguage: ['English', 'Vietnamese'], url: `${SITE.url}/contact/` },
 };
 
@@ -136,7 +128,6 @@ function footer(projects) {
         <h3>Work</h3>
         <ul>
           ${work}
-          <li><a href="/apps/hubstock/">HubStock for Shopify</a></li>
         </ul>
       </nav>
 
@@ -147,7 +138,6 @@ function footer(projects) {
           <li><a href="/#about">About</a></li>
           <li><a href="/#process">How we work</a></li>
           <li><a href="/#faq">FAQ</a></li>
-          <li><a href="${SITE.shopifyPartner}" rel="noopener" target="_blank">Shopify App Store</a></li>
           <li><a href="/contact/">Start a project</a></li>
         </ul>
       </nav>

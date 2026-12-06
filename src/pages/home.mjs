@@ -1,6 +1,6 @@
-import { SITE, esc, ctaBlock, HUB, hubIcon } from '../site.mjs';
-import { PROJECTS, HUBSTOCK } from '../projects.mjs';
-import { projectCard, hubstockCard } from './cards.mjs';
+import { SITE, esc, ctaBlock } from '../site.mjs';
+import { PROJECTS } from '../projects.mjs';
+import { projectCard } from './cards.mjs';
 
 const SERVICES = [
   {
@@ -24,7 +24,7 @@ const SERVICES = [
   {
     id: 'shopify-apps',
     title: 'Shopify apps',
-    text: 'Public and custom Shopify apps built on the Admin API and webhooks. We ship and run our own, HubStock.',
+    text: 'Public and custom Shopify apps built on the Admin API, webhooks and app extensions, including App Store billing.',
     icon: '<path d="M6 2h12l2 5v1a3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1-3 3 3 3 0 0 1-3-3 3 3 0 0 1-3 3 3 3 0 0 1-3-3V7l2-5Zm-1 11.5a5 5 0 0 0 2-.6 5 5 0 0 0 5 0 5 5 0 0 0 5 0 5 5 0 0 0 2 .6V21a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1v-7.5ZM9 15v5h6v-5H9Z"/>',
   },
 ];
@@ -34,7 +34,7 @@ const FEATURES = [
   ['🔍', 'Built to be found', 'Clean HTML, proper headings, schema markup, sitemaps and pages planned around what your customers actually search for.'],
   ['🧮', 'Tools, not just pages', 'Calculators, code lookups, filters and booking flows that answer a visitor’s question on the spot.'],
   ['🔌', 'Connects to what you use', 'Zalo, WhatsApp, Telegram, PayPal, Klaviyo, Shopify, Google Sheets, REST APIs. If it has an API, we can wire it up.'],
-  ['🌏', 'Local and international', 'Clients in Vietnam, Singapore and South Korea, plus our own app on the Shopify App Store. We work in English and Vietnamese.'],
+  ['🌏', 'Local and international', 'Clients in Vietnam, Singapore and South Korea, from local workshops to multi-market Shopify stores. We work in English and Vietnamese.'],
   ['💬', 'Talk to the developer', 'No account managers in between. The person you chat with is the person writing your code.'],
 ];
 
@@ -60,7 +60,7 @@ export const FAQ = [
   ],
   [
     'Do you work with clients outside Vietnam?',
-    'Yes. We have built for clients in Vietnam, Singapore and South Korea, including multi-market Shopify stores, and our own app HubStock is listed on the Shopify App Store. We work in English and Vietnamese, and everything happens online.',
+    'Yes. We have built for clients in Vietnam, Singapore and South Korea, including multi-market Shopify stores. We work in English and Vietnamese, and everything happens online.',
   ],
   [
     'Can you take over or fix an existing website, plugin or app?',
@@ -116,7 +116,7 @@ export function home() {
           </div>
           <ul class="hero-trust" aria-label="Highlights">
             <li>✓ Building for the web since 2014</li>
-            <li>✓ Our own app on the Shopify App Store</li>
+            <li>✓ Shopify apps &amp; WordPress plugins</li>
             <li>✓ Vietnam · Singapore · Korea</li>
           </ul>
         </div>
@@ -130,10 +130,6 @@ export function home() {
             <span class="score-ring" aria-hidden="true"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5"/><circle cx="18" cy="18" r="15.5" class="score-ring-val"/></svg><b>95+</b></span>
             <span class="float-card-text"><strong>Google PageSpeed 95–100</strong><span>Measured on lithaco.com &amp; keb.com.vn</span></span>
           </figcaption>
-          <a href="/apps/hubstock/" class="float-card float-2 float-card--app">
-            ${hubIcon(40)}
-            <span class="float-card-text"><strong>${HUB.name}</strong><span>Live on the Shopify App Store</span></span>
-          </a>
         </figure>
       </div>
     </section>
@@ -183,8 +179,7 @@ export function home() {
         </header>
 
         <div class="grid grid-3">
-          ${PROJECTS.slice(0, 5).map((p) => projectCard(p)).join('\n')}
-          ${hubstockCard(HUBSTOCK)}
+          ${PROJECTS.slice(0, 6).map((p) => projectCard(p)).join('\n')}
         </div>
       </div>
     </section>

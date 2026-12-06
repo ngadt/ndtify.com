@@ -54,7 +54,7 @@ const SERVICES = [
     contactType: 'shopify-app',
     title: 'Shopify apps',
     intro:
-      'Public App Store apps and private custom apps on the Shopify Admin API, webhooks and app extensions. We build and run our own app, HubStock, so we know the whole path from first commit to App Store review.',
+      'Public App Store apps and private custom apps on the Shopify Admin API, webhooks and app extensions.',
     points: [
       'Custom apps for a single store or a group of stores',
       'Public apps ready for Shopify App Store review, including billing',
@@ -63,7 +63,6 @@ const SERVICES = [
       'Support and updates after launch',
     ],
     work: ['ariseo'],
-    extra: `<p class="svc-extra"><a href="/apps/hubstock/" class="link-arrow">See HubStock, our multi-store sync app →</a></p>`,
   },
   {
     id: 'integrations',
@@ -133,7 +132,6 @@ export function services() {
           <ul class="check-list">
             ${s.points.map((pt) => `<li>${esc(pt)}</li>`).join('\n            ')}
           </ul>
-          ${s.extra || ''}
           <p class="svc-start"><a href="/contact/?type=${s.contactType}" class="btn btn-primary">Start a project like this</a></p>
         </div>
         <div class="svc-work">

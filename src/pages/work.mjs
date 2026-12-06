@@ -1,6 +1,6 @@
 import { SITE, esc, abs, breadcrumb, crumbs, ctaBlock } from '../site.mjs';
-import { PROJECTS, HUBSTOCK } from '../projects.mjs';
-import { projectCard, hubstockCard } from './cards.mjs';
+import { PROJECTS } from '../projects.mjs';
+import { projectCard } from './cards.mjs';
 
 export function workIndex() {
   const trail = [
@@ -11,7 +11,7 @@ export function workIndex() {
     path: '/work/',
     title: 'Case Studies: Websites, Stores & Apps | NDTify',
     description:
-      'Case studies from NDTify: custom WordPress and WooCommerce sites, multi-market Shopify stores, interactive web tools and our own Shopify app, HubStock.',
+      'Case studies from NDTify: custom WordPress and WooCommerce sites, multi-market Shopify stores and interactive web tools.',
     schema: [
       breadcrumb(trail),
       {
@@ -37,19 +37,6 @@ export function workIndex() {
         <h2 class="visually-hidden">Client projects</h2>
         <div class="grid grid-3">
 ${PROJECTS.map((p) => projectCard(p, { headingLevel: 3 })).join('\n')}
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <header class="section-head">
-          <p class="kicker">Our own product</p>
-          <h2>We build Shopify apps for ourselves too</h2>
-          <p>HubStock keeps inventory, products and orders in sync across multiple Shopify stores. It is designed, built and supported by NDTify.</p>
-        </header>
-        <div class="grid grid-3 grid-center">
-${hubstockCard(HUBSTOCK)}
         </div>
       </div>
     </section>

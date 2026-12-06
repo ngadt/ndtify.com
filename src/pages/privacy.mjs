@@ -1,7 +1,6 @@
 import { SITE, esc, abs, breadcrumb, crumbs } from '../site.mjs';
 
 const UPDATED = 'November 6, 2026';
-const HUBSTOCK_PRIVACY = 'https://hubstock-multi-store-sync.gadget.app/privacy';
 
 export function privacy() {
   const trail = [
@@ -51,9 +50,6 @@ export function privacy() {
 
         <h2>Your choices</h2>
         <p>Email ${esc(SITE.email)} to see what we hold about you, to correct it, or to have it deleted. We will confirm when it is done.</p>
-
-        <h2>HubStock (our Shopify app)</h2>
-        <p>Merchants who install <a href="/apps/hubstock/">HubStock ‑ Multi‑Store Sync</a> are covered by the app’s own policy, which describes exactly what store, catalog and order data the app processes, how Shopify privacy webhooks are handled and how data is deleted on uninstall: <a href="${HUBSTOCK_PRIVACY}" target="_blank" rel="noopener">HubStock privacy policy</a>.</p>
 
         <h2>Changes</h2>
         <p>If we change what this site collects, we will update this page and the date at the top before the change takes effect.</p>

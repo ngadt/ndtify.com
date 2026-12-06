@@ -23,6 +23,10 @@ RewriteRule ^products/?$ /work/ [R=301,L]
 RewriteCond %{HTTP_HOST} ^(www\.)?ndtify\.com$ [NC]
 RewriteRule ^pricing/?$ /services/ [R=301,L]
 
+# HubStock is temporarily off the Shopify App Store: its old page goes to Shopify app services (302, not permanent)
+RewriteCond %{HTTP_HOST} ^(www\.)?ndtify\.com$ [NC]
+RewriteRule ^apps/hubstock/?$ /services/#shopify-apps [R=302,NE,L]
+
 # Custom 404 page
 ErrorDocument 404 /404.html
 DirectoryIndex index.html index.php
